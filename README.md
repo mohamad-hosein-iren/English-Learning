@@ -62,3 +62,6 @@ My approach is based on:
 ## Goal
 
 This repository documents my English learning journey and serves as a personal reference for reviewing and improving my language skills over time.
+
+
+Learning Journey Started: December 10, 2026
